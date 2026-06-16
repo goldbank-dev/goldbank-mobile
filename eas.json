@@ -1,0 +1,31 @@
+{
+  "cli": {
+    "version": ">= 18.13.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true,
+      "android": {
+      "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://goldbank-server-529742420922.southamerica-east1.run.app",
+        "EXPO_PUBLIC_SSL_FINGERPRINT": "BA:31:41:D9:3C:AA:2C:1C:CD:0E:2D:62:8C:8E:D7:87:23:5B:74:59:9C:23:7D:2B:23:94:76:90:AC:E2:CB:22",
+        "EXPO_PUBLIC_GTK_TOKEN_ADDRESS": "0x8751264B0f82cfE5DD3ad941b4d28FD7a0f896EA",
+        "EXPO_PUBLIC_GTK_BANK_ADDRESS": "0xcF1870caF85bF28072d0aD3E7ef3D8620D48a204",
+        "EXPO_PUBLIC_NETWORK": "mainnet"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
